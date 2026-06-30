@@ -1,0 +1,196 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+/RELEASE_NOTES_v1.2.1.md
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+/tmp/
+*.tmp
+
+# API keys
+.api_key
+api_key.txt
+
+# Flamehaven-Filesearch specific
+# User data storage (uploaded files)
+data/
+*/data/
+
+# Snapshot persistence (P4) — runtime state, deployment-specific, never commit
+.flamehaven_data/
+*/.flamehaven_data/
+
+# Internal development files
+patches.txt
+*.patch
+.audit/
+audit*.jsonl
+doc_sanity_report*.json
+DOC_SANITY_FIXES.md
+PHASE*_COMPLETION_SUMMARY.md
+
+# Historical development artifacts (internal audit reports, design docs — not public docs)
+docs/history/
+
+# Test data
+test_files/
+sample_data/
+
+# Logs and monitoring
+logs/
+*.log
+
+# Backup files
+*.bak
+*_backup/
+*.backup
+
+# Development databases
+*.db
+*.sqlite
+*.sqlite3
+
+# SIDRCE reports and slop-detector outputs (internal quality metrics)
+sidrce_report*.json
+sidrce_cert*.yaml
+certification_report*.yaml
+quality_report*.json
+slop_*.json
+slop_report*.json
+
+# Scratch / test artefacts
+test_doc.txt
+
+# CR-EP internal config
+.cr-ep/
